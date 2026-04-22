@@ -1,0 +1,13 @@
+# BERTimbau classification (Python 3.9+)
+#
+# Pacotes de terceiros (instalar com: pip install -r requirements.txt):
+torch>=2.0.0
+transformers>=4.30.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+#
+# O script classify_bertimbau.py também usa apenas biblioteca padrão:
+# hashlib, json, subprocess, datetime, pathlib, typing — não entram aqui.
+# O modelo neuralmind/bert-base-portuguese-cased é baixado via Hugging Face
+# na primeira execução (rede); credenciais só são necessárias para modelos privados.

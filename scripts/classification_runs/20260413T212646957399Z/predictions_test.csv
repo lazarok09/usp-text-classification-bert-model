@@ -1,0 +1,39 @@
+row_id,frase,empathy_gold,empathy_pred,assertiveness_gold,assertiveness_pred,tone_gold,tone_pred
+106,"Pantim, tua ideia clareou o que parecia perdido, arretado demais.",Alto,Alto,Alto,Alto,Amigável,Amigável
+137,Num é possível que tu num viu o tamanho da bagunça que ficou isso.,Baixo,Alto,Alto,Alto,Agressivo,Amigável
+54,Esse aperreio constante desanima.,Alto,Médio,Médio,Alto,Amigável,Amigável
+101,"Cada detalhe que tu conferiu fez diferença, galado, tá redondinho.",Alto,Alto,Alto,Alto,Amigável,Amigável
+12,"Oxe, deixa de ser galado e assume logo o erro.",Baixo,Alto,Alto,Alto,Agressivo,Amigável
+142,"Pode mandar o resumo quando der, num tô com pressa hoje não.",Médio,Médio,Baixo,Alto,Neutro,Neutro
+170,"Oxe, se pá num é nem comigo isso, num sei não — tô de tiração já.",Médio,Médio,Médio,Alto,Neutro,Neutro
+162,"Meu comparsa, num sei não… eu num quero ser o chato não, visse?",Médio,Médio,Médio,Alto,Amigável,Neutro
+175,"Tá ligado, se pá num é nem comigo isso, ficou meio em cima do muro, tá ligado?",Médio,Médio,Baixo,Alto,Amigável,Amigável
+96,"Não sabia se ria ou se ficava bolado com tanta confusão, visse.",Médio,Alto,Alto,Alto,Neutro,Amigável
+176,"Meu comparsa, se pá num é nem comigo isso, num tô afim de cravar não, quer me tirar é?",Médio,Médio,Médio,Alto,Neutro,Neutro
+44,Mais tarde a gente resolve.,Médio,Alto,Alto,Alto,Neutro,Amigável
+115,"Galado, cê mandou ver, agora tá tudo sob controle.",Alto,Alto,Alto,Alto,Amigável,Amigável
+171,"Meu amorzinho, melhor num falar muito não — num quero passar por grosso não, — tô de tiração já.",Médio,Médio,Médio,Alto,Neutro,Neutro
+117,"Boy, a solução que cê trouxe evitou mais bagunça ainda.",Alto,Alto,Alto,Alto,Amigável,Amigável
+156,"Tu desenhou certinho o que faltava, agora encaixa no que a gente precisa.",Médio,Alto,Médio,Alto,Amigável,Amigável
+63,"Tu chegou todo estribado e bagunçou a coisa toda, boy, agora vamo ajeitar.",Baixo,Alto,Alto,Alto,Agressivo,Amigável
+95,"O serviço que cê entregou tá estribado, deu gosto de acompanhar.",Alto,Alto,Alto,Alto,Amigável,Amigável
+33,Explica aí com calma pra eu acompanhar.,Baixo,Médio,Médio,Alto,Neutro,Neutro
+167,"Dale boy, sei lá, tô só no modo observador, Ah, deixa fluir.",Médio,Alto,Médio,Alto,Amigável,Amigável
+25,Desse jeito é massa trabalhar contigo.,Alto,Alto,Alto,Alto,Amigável,Amigável
+141,"Tô curioso pra saber como tu chegou nessa conclusão, abre o jogo.",Médio,Alto,Médio,Alto,Neutro,Amigável
+111,"Oxe, que jeito massa de resolver, visse, sem precisar gritar.",Alto,Alto,Alto,Alto,Amigável,Amigável
+21,"Oxente, tu mandou bem demais, resolveu tudo ligeiro.",Alto,Alto,Alto,Alto,Amigável,Amigável
+45,"Tá bom, vou pensar depois.",Médio,Médio,Alto,Alto,Amigável,Neutro
+81,"Não sei como tu faz, boy, mas sempre arruma um jeito de bagunçar tudo.",Baixo,Alto,Alto,Alto,Agressivo,Amigável
+13,Tu age como se ninguém tivesse mais nada pra fazer.,Baixo,Alto,Alto,Alto,Agressivo,Amigável
+98,"Oxe, pensei que ia dar problema, mas cê ajeitou rapidinho.",Alto,Alto,Alto,Alto,Amigável,Amigável
+90,"Oxe, depois desse aperreio todo, agora o serviço tá redondinho.",Alto,Alto,Alto,Alto,Amigável,Amigável
+49,"Visse, quando tu muda tudo de última hora aperreia demais.",Médio,Alto,Alto,Alto,Neutro,Amigável
+132,"Bombou demais tua sacada, agora o trampo anda liso.",Médio,Alto,Médio,Alto,Neutro,Amigável
+112,"Boy, tua dedicação fez a diferença, ficou tudo redondinho.",Alto,Alto,Alto,Alto,Amigável,Amigável
+123,"Dale, faz do teu jeito; eu num tô aqui pra mandar em ninguém não.",Baixo,Alto,Alto,Alto,Neutro,Amigável
+60,"Boy, tu viu a confusão que ficou? Cada um puxa pro seu lado e eu que fico no aperreio.",Médio,Alto,Médio,Alto,Neutro,Amigável
+2,"Isso tá uma bagunça danada, cada um puxa pra um lado e sobra pra mim.",Médio,Médio,Médio,Alto,Neutro,Amigável
+183,"Boy, num tô nesse rato de cobrar não, deixa o povo fazer do jeito deles, tá ligado?",Médio,Médio,Médio,Alto,Amigável,Neutro
+109,"Fiquei bolado, mas agora tá estribado, cê salvou o trampo.",Alto,Alto,Médio,Alto,Neutro,Amigável
+134,"Teu cuidado com a parada evitou um rolo danado, valeu mesmo.",Médio,Alto,Médio,Alto,Amigável,Amigável

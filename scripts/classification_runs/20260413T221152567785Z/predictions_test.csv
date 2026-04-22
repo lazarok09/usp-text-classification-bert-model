@@ -1,0 +1,45 @@
+row_id,frase,empathy_gold,empathy_pred,assertiveness_gold,assertiveness_pred,tone_gold,tone_pred
+27,"Ficou simples, organizado e eficiente.",Alto,Alto,Médio,Alto,Amigável,Amigável
+22,"Ficou foi estribado esse resultado, caprichado.",Alto,Alto,Alto,Alto,Amigável,Amigável
+105,"Oxe, visse, essa confusão podia ter sido evitada se todo mundo prestasse atenção.",Baixo,Alto,Alto,Alto,Neutro,Amigável
+81,"Não sei como tu faz, boy, mas sempre arruma um jeito de bagunçar tudo.",Baixo,Alto,Alto,Alto,Agressivo,Amigável
+210,"Deixa de ser galado e assume o que tu fez, oxente.",Baixo,Alto,Médio,Alto,Neutro,Amigável
+4,"Tu prometeu resolver hoje e até agora nada, aí complica demais.",Médio,Médio,Alto,Alto,Neutro,Amigável
+100,"Pantim, cê evitou que a coisa piorasse, visse, muito bom.",Alto,Alto,Alto,Alto,Amigável,Amigável
+112,"Boy, tua dedicação fez a diferença, ficou tudo redondinho.",Alto,Alto,Alto,Alto,Amigável,Amigável
+49,"Visse, quando tu muda tudo de última hora aperreia demais.",Médio,Alto,Alto,Alto,Neutro,Amigável
+147,"Galera num aguenta mais esse vai-e-volta sem decisão, bora fechar logo.",Baixo,Médio,Alto,Médio,Agressivo,Neutro
+77,"Oxente, tua atenção evitou um pantim danado, agora tá massa demais.",Alto,Alto,Alto,Alto,Amigável,Amigável
+183,"Boy, num tô nesse rato de cobrar não, deixa o povo fazer do jeito deles, tá ligado?",Médio,Médio,Médio,Médio,Amigável,Neutro
+20,"Boy, teu trabalho ficou massa demais, deu gosto de ver.",Alto,Alto,Baixo,Alto,Amigável,Amigável
+63,"Tu chegou todo estribado e bagunçou a coisa toda, boy, agora vamo ajeitar.",Baixo,Alto,Alto,Alto,Agressivo,Amigável
+172,"Num tô certo de nada não, num sei não, num quero tomar partido não, quer me tirar é?",Médio,Médio,Alto,Médio,Neutro,Neutro
+78,"Galado, continue assim que o serviço vai ficar sempre redondinho e sem aperreio.",Alto,Alto,Alto,Alto,Amigável,Amigável
+205,"Tu num me enrola com lenga lenga não, eu quero resposta agora.",Baixo,Médio,Alto,Médio,Agressivo,Neutro
+69,"Pantim nada de atenção, cê me deixou encucado com essa demora.",Médio,Alto,Alto,Alto,Neutro,Amigável
+92,"Fiquei bolado com a enrolação, mas no fim deu tudo certo.",Alto,Alto,Alto,Alto,Amigável,Amigável
+196,"Num quero parecer grosso não, mas se pá tu passou do ponto, né.",Alto,Médio,Alto,Médio,Amigável,Neutro
+217,Bora marcar um horário pra gente desenrolar isso com calma.,Alto,Médio,Alto,Alto,Amigável,Amigável
+131,"Cabuloso o jeito que tu organizou isso, boy, ficou redondo de verdade.",Alto,Alto,Médio,Alto,Amigável,Amigável
+83,Cada detalhe que cê ignorou virou um aperreio enorme pra todo mundo.,Médio,Alto,Médio,Alto,Neutro,Amigável
+26,Tu teve uma sacada boa demais nessa solução.,Alto,Alto,Alto,Alto,Amigável,Amigável
+168,"Chegue meu bebê, num quero briga não, sei lá, eu num quero ser o chato não",Médio,Médio,Médio,Médio,Neutro,Neutro
+130,"Tu num me enrola não, ou resolve ou fala que num vai dar.",Baixo,Médio,Alto,Médio,Neutro,Neutro
+184,"Dale boy, eu tô num estouro de cansaço, num vou nem cravar posição não, depois a gente vê.",Médio,Médio,Baixo,Médio,Amigável,Neutro
+136,"Tu promete e num cumpre, aí fica difícil confiar no combinado.",Baixo,Médio,Alto,Alto,Agressivo,Neutro
+7,"O trabalho anda, mas todo torto, feito nas coxas.",Médio,Alto,Médio,Alto,Neutro,Amigável
+61,"Oxente, parece que cê faz por querer, galado, só pra testar minha paciência.",Baixo,Alto,Médio,Alto,Neutro,Amigável
+167,"Dale boy, sei lá, tô só no modo observador, Ah, deixa fluir.",Médio,Alto,Médio,Alto,Amigável,Amigável
+152,"Meu rei, relaxa que a gente acha um jeito, num precisa ficar no estresse.",Alto,Médio,Baixo,Médio,Amigável,Neutro
+151,Num tô de zoeira não: isso aí precisa ser resolvido hoje ainda.,Médio,Médio,Alto,Médio,Neutro,Neutro
+214,"Se tu num gostou, fala logo, num fica nesse vai e vem não.",Baixo,Médio,Médio,Médio,Agressivo,Neutro
+138,"Desce do salto e fala com a gente direito, sem lenga lenga.",Baixo,Médio,Alto,Alto,Agressivo,Amigável
+192,"Faz como tu achar, eu num vou ficar no pé não.",Baixo,Médio,Médio,Médio,Agressivo,Neutro
+32,"Visse, isso funciona mesmo no dia a dia?",Médio,Alto,Médio,Alto,Neutro,Amigável
+34,Tu acha que dá pra usar isso em outros casos?,Médio,Alto,Médio,Alto,Neutro,Amigável
+95,"O serviço que cê entregou tá estribado, deu gosto de acompanhar.",Alto,Alto,Alto,Alto,Amigável,Amigável
+13,Tu age como se ninguém tivesse mais nada pra fazer.,Baixo,Médio,Alto,Alto,Agressivo,Amigável
+146,Mungango de gente que num assume o erro cansa mais que trabalhar.,Baixo,Médio,Médio,Alto,Neutro,Neutro
+126,"Oxe, clareia essa ideia aí que eu num tô sacando onde tu quer chegar.",Médio,Médio,Médio,Médio,Neutro,Neutro
+41,Depois tu explica com mais tempo.,Alto,Médio,Alto,Alto,Amigável,Amigável
+103,"Fiquei arretado com o atraso, mas tua solução foi massa.",Alto,Alto,Alto,Alto,Amigável,Amigável

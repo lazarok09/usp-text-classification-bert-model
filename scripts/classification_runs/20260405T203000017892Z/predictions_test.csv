@@ -1,0 +1,25 @@
+row_id,frase,empathy_gold,empathy_pred,assertiveness_gold,assertiveness_pred,tone_gold,tone_pred
+61,"Oxente, parece que cê faz por querer, galado, só pra testar minha paciência.",Baixo,Alto,Médio,Alto,Neutro,Amigável
+92,"Fiquei bolado com a enrolação, mas no fim deu tudo certo.",Alto,Alto,Alto,Alto,Amigável,Amigável
+59,"Oxe, visse? Esse rolo todo tá me deixando arretado demais, não dá pra aguentar.",Médio,Alto,Alto,Alto,Neutro,Amigável
+117,"Boy, a solução que cê trouxe evitou mais bagunça ainda.",Alto,Alto,Alto,Alto,Amigável,Amigável
+36,"Oxe, e se mudar essa parte, melhora?",Alto,Alto,Alto,Alto,Amigável,Amigável
+43,"Pode ser, deixa assim por enquanto.",Médio,Alto,Médio,Alto,Neutro,Amigável
+74,"Pantim, essa ideia tua foi arretada, curti demais a solução.",Alto,Alto,Alto,Alto,Amigável,Amigável
+38,Quero ver como isso se desenrola depois.,Médio,Alto,Alto,Alto,Neutro,Amigável
+12,"Oxe, deixa de ser galado e assume logo o erro.",Baixo,Alto,Alto,Alto,Agressivo,Amigável
+20,"Boy, teu trabalho ficou massa demais, deu gosto de ver.",Alto,Alto,Baixo,Alto,Amigável,Amigável
+57,"Oxente, desse jeito tu vai longe.",Alto,Alto,Alto,Alto,Amigável,Amigável
+54,Esse aperreio constante desanima.,Alto,Alto,Médio,Alto,Amigável,Amigável
+65,"Oxe, fiquei bolado com esse jeito tabacudo de resolver as coisas, sem cuidado.",Baixo,Alto,Alto,Alto,Agressivo,Amigável
+50,"Oxe, desse jeito eu fico sem saber o que priorizar.",Baixo,Alto,Alto,Alto,Neutro,Amigável
+103,"Fiquei arretado com o atraso, mas tua solução foi massa.",Alto,Alto,Alto,Alto,Amigável,Amigável
+51,Tu disse que ia ajudar e sumiu.,Médio,Alto,Alto,Alto,Neutro,Amigável
+8,Tu fez o serviço todo troncho e quer que eu resolva depois.,Baixo,Alto,Alto,Alto,Agressivo,Amigável
+115,"Galado, cê mandou ver, agora tá tudo sob controle.",Alto,Alto,Alto,Alto,Amigável,Amigável
+35,Fiquei pensando se tem outro caminho.,Médio,Alto,Médio,Alto,Neutro,Amigável
+80,"Esse rolo que cê deixou atrasou geral, visse, agora vamo correr atrás.",Médio,Alto,Alto,Alto,Neutro,Amigável
+84,"Tô bolado com esse atraso, parecia até que cê não se ligava no combinado.",Alto,Alto,Médio,Alto,Amigável,Amigável
+58,"Assim é bom demais trabalhar, tudo flui.",Alto,Alto,Alto,Alto,Amigável,Amigável
+55,"Boy, quando tu quer, tu arrebenta.",Alto,Alto,Alto,Alto,Amigável,Amigável
+71,"Boy, tu tá é massa demais, cada vez melhora mais nesse jeito teu.",Alto,Alto,Alto,Alto,Amigável,Amigável

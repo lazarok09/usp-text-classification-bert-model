@@ -1,0 +1,64 @@
+row_id,frase,empathy_gold,empathy_pred,assertiveness_gold,assertiveness_pred,tone_gold,tone_pred
+100,"Fiquei encabulado com o jeito tabacudo de resolver, mas deu certo.",Médio,Alto,Alto,Alto,Agressivo,Amigável
+208,"Vou te dizer na lata: isso aí foi vacilo feio, para de se fazer de doido.",Médio,Alto,Baixo,Alto,Agressivo,Agressivo
+14,Esse comportamento é de lascar a paciência de qualquer um.,Médio,Médio,Alto,Médio,Agressivo,Amigável
+295,"Tô evitando “eu acho” sem base; se eu num sei, eu falo que num sei.",Médio,Médio,Alto,Médio,Neutro,Agressivo
+26,Desse jeito é massa trabalhar contigo.,Alto,Alto,Alto,Alto,Amigável,Amigável
+65,"Visse, o jeito que cê fala deixa todo mundo encabulado, parece até brincadeira.",Baixo,Baixo,Alto,Alto,Agressivo,Agressivo
+4,"Tu prometeu resolver hoje e até agora nada, aí complica demais.",Médio,Baixo,Alto,Alto,Neutro,Amigável
+114,"Pantim, quase perdi a paciência, mas cê conseguiu ajeitar.",Alto,Alto,Alto,Alto,Amigável,Amigável
+159,Tá de tiração esse vai-e-volta; decide logo o que tu quer da gente.,Baixo,Baixo,Alto,Alto,Agressivo,Agressivo
+243,"Eu num tô cobrando resultado agora não, só quero saber se tu tá de pé.",Alto,Baixo,Baixo,Médio,Amigável,Agressivo
+299,"Se tu quiser silêncio, eu respeito; se tu quiser conversa, eu tô por aqui.",Alto,Baixo,Médio,Médio,Amigável,Neutro
+216,"Prefiro ficar quieto a falar e piorar a situação, tá ligado.",Médio,Médio,Alto,Alto,Neutro,Neutro
+211,"Deixa de ser galado e assume o que tu fez, oxente.",Baixo,Alto,Médio,Alto,Neutro,Amigável
+289,"Se tu topar, a gente escreve por escrito o que ficou decidido, só pra constar.",Médio,Alto,Baixo,Baixo,Neutro,Neutro
+22,"Ficou foi estribado esse resultado, caprichado.",Alto,Alto,Alto,Alto,Amigável,Amigável
+30,"Oxe, me conta melhor essa ideia que fiquei curioso.",Médio,Alto,Alto,Alto,Neutro,Neutro
+291,"Se tu precisar de um intermediário, a gente acha alguém neutro e pronto.",Baixo,Médio,Alto,Baixo,Agressivo,Neutro
+252,"Tô numa de reduzir ruído: frase curta, objetivo claro, todo mundo ganha.",Médio,Alto,Médio,Alto,Neutro,Amigável
+81,"Esse rolo que cê deixou atrasou geral, visse, agora vamo correr atrás.",Médio,Alto,Alto,Alto,Neutro,Amigável
+229,"Oxe, num é bronca não — eu só quero entender o que ficou combinado mesmo.",Médio,Baixo,Baixo,Baixo,Neutro,Agressivo
+281,Tô numa de ouvir o que tá incomodando antes de sugerir qualquer solução.,Médio,Médio,Alto,Alto,Neutro,Neutro
+305,Tô preferindo mensagem objetiva do que discurso bonito que num vira ação.,Baixo,Alto,Médio,Médio,Agressivo,Agressivo
+104,"Fiquei arretado com o atraso, mas tua solução foi massa.",Alto,Alto,Alto,Alto,Amigável,Amigável
+121,"Bora ver depois com mais tempo, agora tô num corre danado e num consigo decidir nada.",Médio,Médio,Baixo,Baixo,Neutro,Agressivo
+2,"Isso tá uma bagunça danada, cada um puxa pra um lado e sobra pra mim.",Médio,Baixo,Médio,Médio,Neutro,Agressivo
+131,"Tu num me enrola não, ou resolve ou fala que num vai dar.",Baixo,Baixo,Alto,Médio,Neutro,Agressivo
+138,Num é possível que tu num viu o tamanho da bagunça que ficou isso.,Baixo,Baixo,Alto,Baixo,Agressivo,Agressivo
+146,Seboseira é deixar a coisa pela metade e fingir que tá tudo certo.,Baixo,Alto,Alto,Médio,Agressivo,Neutro
+92,"Curti demais como tu resolveu sem estresse, boy, ficou massa.",Alto,Alto,Alto,Alto,Amigável,Amigável
+40,"Tá certo então, depois a gente vê isso.",Alto,Médio,Alto,Médio,Amigável,Neutro
+217,"Oxe, tô só observando, depois eu digo se concordo ou não.",Alto,Médio,Médio,Médio,Amigável,Neutro
+290,"Tô num clima de respeito, visse: discordar faz parte, agressão num precisa.",Alto,Baixo,Alto,Baixo,Amigável,Neutro
+273,"Eu num tô no salto não, visse — tô no chão, tentando ajeitar a parada.",Médio,Médio,Alto,Baixo,Neutro,Agressivo
+297,"Se der pra fazer numa boa, melhor; se num der, a gente reorganiza sem drama.",Alto,Alto,Baixo,Médio,Amigável,Amigável
+96,"O serviço que cê entregou tá estribado, deu gosto de acompanhar.",Alto,Alto,Alto,Alto,Amigável,Amigável
+253,"Se tu quiser feedback, eu dou; se tu só quiser desabafar, eu também escuto.",Alto,Médio,Médio,Médio,Amigável,Neutro
+228,"Se tiver um link ou um print, ajuda, porque eu num tô vendo a mesma tela que tu.",Baixo,Médio,Baixo,Médio,Agressivo,Neutro
+195,"Ie é é, num tô entendendo se é briga ou é conversa.",Baixo,Baixo,Médio,Médio,Agressivo,Agressivo
+162,"Oxe, tá meio nebuloso isso aí. Faz o que tu achar.",Médio,Médio,Médio,Alto,Neutro,Agressivo
+158,"Num vou ficar no rato de cobrar não, mas num some com o combinado não.",Médio,Baixo,Alto,Médio,Neutro,Agressivo
+242,"Ah, e se num der certo, a gente volta pro plano B sem drama, combinado?",Médio,Médio,Médio,Médio,Neutro,Neutro
+157,"Tu desenhou certinho o que faltava, agora encaixa no que a gente precisa.",Médio,Alto,Médio,Alto,Amigável,Amigável
+135,"Teu cuidado com a parada evitou um rolo danado, valeu mesmo.",Médio,Alto,Médio,Alto,Amigável,Amigável
+147,Mungango de gente que num assume o erro cansa mais que trabalhar.,Baixo,Baixo,Médio,Médio,Neutro,Amigável
+184,"Boy, num tô nesse rato de cobrar não, deixa o povo fazer do jeito deles, tá ligado?",Médio,Médio,Médio,Médio,Amigável,Agressivo
+171,"Oxe, se pá num é nem comigo isso, num sei não — tô de tiração já.",Médio,Médio,Médio,Médio,Neutro,Agressivo
+75,"Pantim, essa ideia tua foi arretada, curti demais a solução.",Alto,Alto,Alto,Alto,Amigável,Amigável
+230,"Boy, se der ruim pra alguém, me avisa que eu ajusto o que for do meu lado.",Médio,Alto,Médio,Médio,Amigável,Amigável
+24,"Gostei da tua postura, bem tranquila e segura.",Alto,Alto,Médio,Alto,Amigável,Amigável
+306,"Num é frieza não — é cautela, porque eu já vi muita coisa dar ruim por pressa.",Médio,Médio,Médio,Médio,Neutro,Amigável
+99,"Oxe, pensei que ia dar problema, mas cê ajeitou rapidinho.",Alto,Alto,Alto,Alto,Amigável,Amigável
+188,"Te amo comparcinha, mas num vou brigar por causa disso não — faz o que tu achar melhor.",Alto,Baixo,Alto,Médio,Amigável,Neutro
+164,"Meu comparsa, num tô afim de cravar não… num quero tomar partido não, estouro de cansaço já.",Médio,Médio,Médio,Médio,Neutro,Neutro
+42,Depois tu explica com mais tempo.,Alto,Médio,Alto,Alto,Amigável,Neutro
+261,"Num tô pedindo milagre não, só organização pra num virar correria em cima da hora.",Médio,Baixo,Médio,Médio,Neutro,Agressivo
+293,Deixa eu só confirmar se isso vale pra hoje ou se é só uma ideia solta.,Médio,Médio,Médio,Médio,Neutro,Neutro
+132,"Cabuloso o jeito que tu organizou isso, boy, ficou redondo de verdade.",Alto,Alto,Médio,Alto,Amigável,Amigável
+77,"Boy, teu cuidado com os detalhes deixou tudo estribado e organizado.",Alto,Alto,Alto,Alto,Amigável,Amigável
+50,"Visse, quando tu muda tudo de última hora aperreia demais.",Médio,Alto,Alto,Alto,Neutro,Amigável
+48,"Anotado aqui, depois vejo.",Alto,Médio,Alto,Alto,Amigável,Amigável
+116,"Galado, cê mandou ver, agora tá tudo sob controle.",Alto,Alto,Alto,Alto,Amigável,Amigável
+20,"Boy, teu trabalho ficou massa demais, deu gosto de ver.",Alto,Alto,Baixo,Alto,Amigável,Amigável
+256,"Se pá eu tô viajando, mas me parece que a gente tá falando de coisas diferentes.",Médio,Médio,Baixo,Médio,Neutro,Neutro

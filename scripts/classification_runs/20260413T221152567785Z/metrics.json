@@ -1,0 +1,294 @@
+{
+  "run_id": "20260413T221152567785Z",
+  "metrics_schema": "v2_extended",
+  "targets": {
+    "empathy": {
+      "accuracy": 0.4318181818181818,
+      "balanced_accuracy": 0.4166666666666667,
+      "matthews_corrcoef": 0.15468026194978143,
+      "f1_weighted": 0.34919786096256683,
+      "f1_macro": 0.3372549019607843,
+      "f1_micro": 0.4318181818181818,
+      "precision_weighted": 0.29318181818181815,
+      "recall_weighted": 0.4318181818181818,
+      "precision_macro": 0.2833333333333333,
+      "recall_macro": 0.4166666666666667,
+      "cohen_kappa": 0.1352201257861636,
+      "cohen_kappa_ordinal_linear": 0.17910447761194037,
+      "cohen_kappa_ordinal_quadratic": 0.22807017543859665,
+      "predicted_classes": [
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Médio",
+        "Médio",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Médio",
+        "Médio",
+        "Médio",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Médio",
+        "Médio",
+        "Médio",
+        "Alto"
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n        Alto       0.50      0.75      0.60        16\n       Baixo       0.00      0.00      0.00        14\n       Médio       0.35      0.50      0.41        14\n\n    accuracy                           0.43        44\n   macro avg       0.28      0.42      0.34        44\nweighted avg       0.29      0.43      0.35        44\n",
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          4
+        ],
+        [
+          5,
+          0,
+          9
+        ],
+        [
+          7,
+          0,
+          7
+        ]
+      ],
+      "confusion_matrix_row_normalized": [
+        [
+          0.75,
+          0.0,
+          0.25
+        ],
+        [
+          0.35714285714285715,
+          0.0,
+          0.6428571428571429
+        ],
+        [
+          0.5,
+          0.0,
+          0.5
+        ]
+      ]
+    },
+    "assertiveness": {
+      "accuracy": 0.5681818181818182,
+      "balanced_accuracy": 0.36752136752136755,
+      "matthews_corrcoef": 0.10886643294431515,
+      "f1_weighted": 0.5364262930052404,
+      "f1_macro": 0.3529657477025898,
+      "f1_micro": 0.5681818181818182,
+      "precision_weighted": 0.5123505526731333,
+      "recall_weighted": 0.5681818181818182,
+      "precision_macro": 0.34325889164598844,
+      "recall_macro": 0.36752136752136755,
+      "cohen_kappa": 0.10588235294117643,
+      "cohen_kappa_ordinal_linear": 0.14396887159533078,
+      "cohen_kappa_ordinal_quadratic": 0.20263591433278416,
+      "predicted_classes": [
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Médio",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Médio",
+        "Médio",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Médio",
+        "Alto",
+        "Alto"
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n        Alto       0.65      0.77      0.70        26\n       Baixo       0.00      0.00      0.00         3\n       Médio       0.38      0.33      0.36        15\n\n    accuracy                           0.57        44\n   macro avg       0.34      0.37      0.35        44\nweighted avg       0.51      0.57      0.54        44\n",
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          6
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          10,
+          0,
+          5
+        ]
+      ],
+      "confusion_matrix_row_normalized": [
+        [
+          0.7692307692307693,
+          0.0,
+          0.23076923076923078
+        ],
+        [
+          0.3333333333333333,
+          0.0,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    "tone": {
+      "accuracy": 0.4772727272727273,
+      "balanced_accuracy": 0.3881578947368421,
+      "matthews_corrcoef": 0.1281538601856748,
+      "f1_weighted": 0.4106488269794722,
+      "f1_macro": 0.3373655913978495,
+      "f1_micro": 0.4772727272727273,
+      "precision_weighted": 0.3688087774294671,
+      "recall_weighted": 0.4772727272727273,
+      "precision_macro": 0.30574712643678165,
+      "recall_macro": 0.3881578947368421,
+      "cohen_kappa": 0.1161572052401747,
+      "cohen_kappa_ordinal_linear": null,
+      "cohen_kappa_ordinal_quadratic": null,
+      "predicted_classes": [
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Neutro",
+        "Amigável",
+        "Neutro",
+        "Amigável",
+        "Amigável",
+        "Neutro",
+        "Amigável",
+        "Neutro",
+        "Amigável",
+        "Amigável",
+        "Neutro",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Neutro",
+        "Neutro",
+        "Neutro",
+        "Neutro",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Neutro",
+        "Neutro",
+        "Neutro",
+        "Amigável",
+        "Neutro",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Amigável",
+        "Neutro",
+        "Neutro",
+        "Amigável",
+        "Amigável"
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n   Agressivo       0.00      0.00      0.00         9\n    Amigável       0.52      0.79      0.62        19\n      Neutro       0.40      0.38      0.39        16\n\n    accuracy                           0.48        44\n   macro avg       0.31      0.39      0.34        44\nweighted avg       0.37      0.48      0.41        44\n",
+      "confusion_matrix": [
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          15,
+          4
+        ],
+        [
+          0,
+          10,
+          6
+        ]
+      ],
+      "confusion_matrix_row_normalized": [
+        [
+          0.0,
+          0.4444444444444444,
+          0.5555555555555556
+        ],
+        [
+          0.0,
+          0.7894736842105263,
+          0.21052631578947367
+        ],
+        [
+          0.0,
+          0.625,
+          0.375
+        ]
+      ]
+    }
+  }
+}
