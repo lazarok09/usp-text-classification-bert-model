@@ -81,25 +81,4 @@ bun run index.ts
 This project was created using `bun init` in bun v1.3.5. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
 
 ---
-
-## Exportar TCC Markdown -> Word (template institucional)
-
-Para gerar o `.docx` com os estilos do template `docs/Template TCC_PT.docx`:
-
-1. Instale o Pandoc (uma vez).
-2. Rode:
-
-```
-bash scripts/export_tcc_docx.sh docs/tcc_final_completo.md docs/tcc_final_completo.docx
-```
-
-Isso aplica:
-
-- `--reference-doc docs/Template TCC_PT.docx` (estilos do Word)
-- configurações de export em `docs/pandoc/tcc-word.yaml`
-
-Se quiser usar os caminhos padrão, basta:
-
-```
-bash scripts/export_tcc_docx.sh
-```
+ 
