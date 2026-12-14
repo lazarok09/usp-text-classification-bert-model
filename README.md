@@ -22,6 +22,8 @@
 
 # Classifying Recife Portuguese under nonviolent communication
 
+Most text classifiers look great on accuracy until you check the rare classes. fine-tuned a multi-head   BERTimbau model on Portuguese under nonviolent-communication criteria (empathy, assertiveness, and tone) to test how  balanced class weights fix minority-class collapse—and where accuracy pays the price. 
+
 Short sentences in Recife Portuguese, labeled with nonviolent-communication criteria: empathy, assertiveness, and tone. A shared [BERTimbau](https://huggingface.co/neuralmind/bert-base-portuguese-cased) encoder feeds three linear heads, trained with balanced class weights. On one CSV and one split, the unweighted loss never emits the rare classes; balanced weights fill those columns, and tone accuracy pays for it.
 
 <p align="center">
