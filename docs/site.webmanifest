@@ -1,0 +1,23 @@
+{
+  "name": "Recife Portuguese NVC Classification — BERTimbau Thesis",
+  "short_name": "Recife NVC BERT",
+  "description": "MBA USP/Esalq thesis presentation: 3-head BERTimbau classification of Recife Portuguese under Nonviolent Communication criteria with balanced class weights.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090e1a",
+  "theme_color": "#090e1a",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
