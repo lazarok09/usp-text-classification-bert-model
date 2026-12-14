@@ -22,9 +22,11 @@
 
 # Classifying Recife Portuguese under nonviolent communication
 
-Most text classifiers look great on accuracy until you check the rare classes. fine-tuned a multi-head   BERTimbau model on Portuguese under nonviolent-communication criteria (empathy, assertiveness, and tone) to test how  balanced class weights fix minority-class collapse—and where accuracy pays the price. 
+Inspired by sentiment analysis—but focused on nuances general-purpose LLMs often miss. I fine-tuned a multi-head BERTimbau classifier on Recife Portuguese (empathy, assertiveness, and tone) following Non Violent Communication pappers to highlight the value of targeted fine-tuning, the real trade-offs of balanced class weights, and why choosing the right evaluation metrics changes the whole story.
+ 
+Most text classifiers look great on accuracy until you check the rare classes. So I wanted to produce a balanced class weights to fix minority-class collapse—and identify where the accuracy pays the price.
 
-Short sentences in Recife Portuguese, labeled with nonviolent-communication criteria: empathy, assertiveness, and tone. A shared [BERTimbau](https://huggingface.co/neuralmind/bert-base-portuguese-cased) encoder feeds three linear heads, trained with balanced class weights. On one CSV and one split, the unweighted loss never emits the rare classes; balanced weights fill those columns, and tone accuracy pays for it.
+So we have short sentences in Recife Portuguese, labeled with nonviolent-communication criteria: empathy, assertiveness, and tone. A shared [BERTimbau](https://huggingface.co/neuralmind/bert-base-portuguese-cased) encoder feeds three linear heads, trained with balanced class weights. On one CSV and one split, the unweighted loss never emits the rare classes; balanced weights fill those columns, and tone accuracy get some important trade-offs due to all of this.
 
 <p align="center">
   <img src="assets/metrics-3d.gif" width="820" alt="Rotating 3D bars of holdout scores. Slate bars are the run without class weights, amber bars the run with balanced weights. Front row is balanced accuracy, then macro-F1, MCC, and Cohen's kappa. Tone's rear bars, MCC and kappa, are taller in slate than in amber.">
